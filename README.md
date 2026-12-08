@@ -28,5 +28,5 @@
 Clone the repository and navigate into the project directory:
 
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-cd your-repo-name
+git clone [https://github.com/Zee-cyberr/Ceasar-and-Vigenere-cipher.git](https://github.com/Zee-cyberr/Ceasar-and-Vigenere-cipher.git)
+cd Ceasar-and-Vigenere-cipher
